@@ -1,0 +1,66 @@
+body {
+    background: white !important;
+    color: black;
+}
+
+/* Custom Styling for Color & Size Selection */
+.color-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.color-box.selected {
+    border: 5px solid rgb(255, 255, 255);
+    transform: scale(1.2);
+}
+
+.size-box {
+    padding: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+    border-radius: 5px;
+    opacity: 0.5;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.size-box.enabled {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.size-box.selected {
+    background: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+/* Button Customization */
+.add-to-cart {
+    background-color: white !important;
+    color: black !important; /* Ensure the text is readable */
+    border: 2px solid black; /* Add a black border for contrast */
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: rgb(117, 117, 117) !important;
+    color: white !important;
+}
+
+.add-to-cart.enabled {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Reviews Section */
+.review {
+    background: rgba(0, 0, 0, 0.355);
+    padding: 16px;
+    border-radius: 5px;
+    margin-top: 10px;
+    color: white;
+}

@@ -1,0 +1,115 @@
+/* General Page Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa !important;
+    color: black;
+}
+
+/* Main Container */
+.container {
+    max-width: 800px;
+    margin-top: 3rem;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h2, h4, h5, h6 {
+    color: #333;
+}
+
+/* Order Summary Card */
+#order-summary {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    color: black; /* Ensure text inside the order summary is black */
+}
+
+/* Ensure all text in the receipt section is black */
+.receipt-items,
+.receipt-items * {
+    color: black !important;
+}
+
+.receipt-totals,
+.receipt-totals * {
+    color: black !important;
+}
+
+/* Ensuring subtotal, delivery fee, and total are also black */
+#receiptSubtotal,
+#receiptDelivery,
+#receiptDeliveryTime,
+#receiptTotal {
+    color: black !important;
+    font-weight: bold;
+}
+
+
+/* Form Inputs & Selects */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Checkout Button */
+.checkout-btn {
+    background: black;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #333;
+}
+
+/* Delivery Method Buttons */
+.delivery-method-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.delivery-method-buttons button {
+    width: 48%;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #f2f2f2;
+    color: #333;
+    transition: background 0.3s;
+}
+
+.delivery-method-buttons button.active,
+.delivery-method-buttons button:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .delivery-method-buttons {
+        flex-direction: column;
+    }
+
+    .delivery-method-buttons button {
+        width: 100%;
+    }
+}
